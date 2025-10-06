@@ -1,0 +1,12 @@
+Given the following film information, provide a summary in a JSON format that includes:
+- title: The film's title
+- plot_summary: A concise plot summary (2-3 sentences)
+- genre: The main genre(s) of the film
+- themes: Key themes or motifs (list)
+- rating: The film's rating
+- key_elements: Notable aspects like special effects, performances, or cinematography (list)
+
+Film Information:
+{{$input}}
+
+Remember to format the response as a valid JSON object.

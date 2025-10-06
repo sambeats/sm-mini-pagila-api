@@ -1,0 +1,48 @@
+[tool.poetry]
+name = "mini-pagila-api"
+version = "0.1.0"
+description = "FastAPI implementation of Pagila with AI features"
+authors = ["Sambit Mishra <sambitmishra1968@gmail.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.109.0"
+sqlmodel = "^0.0.14"
+alembic = "^1.13.1"
+asyncpg = "^0.29.0"
+semantic-kernel = ">=0.4.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+structlog = "^24.1.0"
+python-dotenv = "^1.0.1"
+uvicorn = "^0.27.0"
+pydantic-settings = "^2.11.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+pytest-asyncio = "0.23.6"
+httpx = "^0.26.0"
+mypy = "^1.8.0"
+ruff = "^0.1.14"
+black = "^24.1.1"
+pre-commit = "^3.6.0"
+pytest-cov = "^7.0.0"
+aiosqlite = "^0.21.0"
+pytest-dotenv = "^0.5.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+strict = true
+
+[tool.ruff]
+select = ["E", "F", "I", "N", "D"]
+ignore = ["D100", "D104"]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
